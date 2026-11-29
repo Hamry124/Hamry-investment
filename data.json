@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated": "2026-11-29T02:54:00.969Z",
+  "updated": "2026-11-29T11:20:31.398Z",
   "phase": 2,
   "prices": {
     "128940": {
@@ -22,72 +22,72 @@
       "price": 316500
     },
     "bitcoin": {
-      "price": 59294,
-      "chg": -1.05739
+      "price": 58708,
+      "chg": -0.87145
     },
     "ethereum": {
-      "price": 1644.35,
-      "chg": -1.16993
+      "price": 1623.95,
+      "chg": -1.37573
     },
     "ripple": {
-      "price": 0.937052,
-      "chg": -1.37749
+      "price": 0.919919,
+      "chg": -1.88306
     },
     "solana": {
-      "price": 70.4,
-      "chg": -1.82477
+      "price": 69.74,
+      "chg": -1.44512
     },
     "hyperliquid": {
-      "price": 62.69,
-      "chg": -2.61637
+      "price": 61.88,
+      "chg": -0.94901
     },
     "dogecoin": {
-      "price": 0.05644,
-      "chg": -2.18535
+      "price": 0.055734,
+      "chg": -1.63976
     },
     "chainlink": {
-      "price": 9.06,
-      "chg": -2.75178
+      "price": 9.11,
+      "chg": -0.36279
     },
     "uniswap": {
-      "price": 4.7,
-      "chg": -1.95103
+      "price": 4.56,
+      "chg": -2.69789
     },
     "sui": {
-      "price": 0.651766,
-      "chg": -3.15645
-    },
-    "ondo-finance": {
-      "price": 0.291078,
-      "chg": 0.88587
+      "price": 0.641416,
+      "chg": -3.22085
     },
     "aave": {
-      "price": 91.73,
-      "chg": -2.89513
+      "price": 89.85,
+      "chg": -3.94293
+    },
+    "ondo-finance": {
+      "price": 0.271188,
+      "chg": -3.48681
     },
     "morpho": {
-      "price": 1.58,
-      "chg": -3.58209
+      "price": 1.51,
+      "chg": -5.55304
     },
     "world-liberty-financial": {
-      "price": 0.01664824,
-      "chg": -52.03558
+      "price": 0.01673406,
+      "chg": -12.38881
     },
     "filecoin": {
-      "price": 0.507961,
-      "chg": -3.56802
+      "price": 0.495652,
+      "chg": -2.93253
     },
     "pendle": {
-      "price": 1.15,
-      "chg": -3.59849
+      "price": 1.12,
+      "chg": -3.47009
     },
     "zksync": {
-      "price": 0.00588264,
-      "chg": -6.29633
+      "price": 0.00567632,
+      "chg": -6.21869
     },
     "centrifuge": {
-      "price": 0.060339,
-      "chg": -3.23337
+      "price": 0.057166,
+      "chg": -5.13179
     },
     "NVDA": {
       "price": 150.49
@@ -265,7 +265,7 @@
     "bitcoin": {
       "ath": "-53%",
       "athAbs": 126080,
-      "rsi": 42,
+      "rsi": 41,
       "chart": 25,
       "trend": "down"
     },
@@ -277,10 +277,10 @@
       "trend": "down"
     },
     "ripple": {
-      "ath": "-74%",
+      "ath": "-75%",
       "athAbs": 3.65,
       "rsi": 43,
-      "chart": 25,
+      "chart": 15,
       "trend": "down"
     },
     "solana": {
@@ -291,7 +291,7 @@
       "trend": "down"
     },
     "hyperliquid": {
-      "ath": "-36%",
+      "ath": "-37%",
       "athAbs": 97.96,
       "rsi": 55
     },
@@ -314,17 +314,17 @@
       "ath": "-88%",
       "athAbs": 5.35
     },
-    "ondo-finance": {
-      "ath": "-86%",
-      "athAbs": 2.14
-    },
     "aave": {
       "ath": "-86%",
       "athAbs": 661.69,
       "rsi": 23
     },
+    "ondo-finance": {
+      "ath": "-87%",
+      "athAbs": 2.14
+    },
     "morpho": {
-      "ath": "-62%",
+      "ath": "-64%",
       "athAbs": 4.17
     },
     "world-liberty-financial": {
@@ -652,16 +652,16 @@
   "opts": {
     "BTC": {
       "maxPain": 60000,
-      "pcr": 2.99,
-      "pcrVol": 2.1,
+      "pcr": 2.96,
+      "pcrVol": 2.68,
       "maxPainTotal": 68000,
       "pcrTotal": 0.81,
       "expiry": "30NOV26"
     },
     "ETH": {
       "maxPain": 1660,
-      "pcr": 1.7,
-      "pcrVol": 1.68,
+      "pcr": 1.66,
+      "pcrVol": 0.63,
       "maxPainTotal": 1900,
       "pcrTotal": 0.63,
       "expiry": "30NOV26"
@@ -705,9 +705,9 @@
     "fngCls": "Extreme Fear",
     "btcDom": 56.1,
     "kimchi": 1.8,
-    "kimchiKrw": 1432569,
-    "altseason": 63,
-    "altBeat": 31,
+    "kimchiKrw": 1448967,
+    "altseason": 47,
+    "altBeat": 23,
     "altTotal": 49,
     "altWindow": "30d"
   },
