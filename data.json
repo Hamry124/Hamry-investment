@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated": "2026-12-20T01:37:04.621Z",
+  "updated": "2026-12-20T07:28:40.505Z",
   "phase": 2,
   "prices": {
     "128940": {
@@ -22,72 +22,72 @@
       "price": 352500
     },
     "bitcoin": {
-      "price": 46966,
-      "chg": 0.0426
+      "price": 46418,
+      "chg": -1.4338
     },
     "ethereum": {
-      "price": 1564.12,
-      "chg": 0.36869
+      "price": 1542.87,
+      "chg": -1.41256
     },
     "ripple": {
-      "price": 0.788858,
-      "chg": 0.03361
+      "price": 0.781303,
+      "chg": -1.4482
     },
     "solana": {
-      "price": 60.04,
-      "chg": 0.93774
+      "price": 59.51,
+      "chg": -0.98759
     },
     "hyperliquid": {
-      "price": 66.65,
-      "chg": 0.09776
+      "price": 65.88,
+      "chg": -0.50941
     },
     "dogecoin": {
-      "price": 0.04979615,
-      "chg": 0.61262
+      "price": 0.04956831,
+      "chg": -0.48933
     },
     "chainlink": {
-      "price": 7.88,
-      "chg": -1.65251
+      "price": 7.86,
+      "chg": -1.24981
     },
     "uniswap": {
-      "price": 4.5,
-      "chg": 2.0794
+      "price": 4.44,
+      "chg": 0.05886
     },
     "sui": {
-      "price": 0.604287,
-      "chg": -0.74711
+      "price": 0.592867,
+      "chg": -3.52097
     },
     "aave": {
-      "price": 96.47,
-      "chg": -2.52341
+      "price": 95.18,
+      "chg": -0.85484
     },
     "morpho": {
       "price": 1.74,
-      "chg": 10.42367
+      "chg": 6.08182
     },
     "ondo-finance": {
-      "price": 0.222101,
-      "chg": -0.8516
+      "price": 0.218483,
+      "chg": -2.74963
     },
     "filecoin": {
-      "price": 0.456192,
-      "chg": -4.10887
+      "price": 0.453229,
+      "chg": -3.56434
     },
     "world-liberty-financial": {
-      "price": 0.00696062,
-      "chg": 2.3084
+      "price": 0.00678004,
+      "chg": -2.46663
     },
     "pendle": {
-      "price": 0.951604,
-      "chg": 0.68957
+      "price": 0.932355,
+      "chg": -0.95338
     },
     "zksync": {
-      "price": 0.00616215,
-      "chg": -1.52132
+      "price": 0.00614603,
+      "chg": -2.64129
     },
     "centrifuge": {
-      "price": 0.054494,
-      "chg": 0.18407
+      "price": 0.052985,
+      "chg": -3.54233
     },
     "NVDA": {
       "price": 141.22
@@ -270,14 +270,14 @@
       "trend": "down"
     },
     "ethereum": {
-      "ath": "-68%",
+      "ath": "-69%",
       "athAbs": 4946.05,
-      "rsi": 43,
+      "rsi": 42,
       "chart": 50,
       "trend": "side"
     },
     "ripple": {
-      "ath": "-78%",
+      "ath": "-79%",
       "athAbs": 3.65,
       "rsi": 41,
       "chart": 25,
@@ -286,12 +286,12 @@
     "solana": {
       "ath": "-80%",
       "athAbs": 293.31,
-      "rsi": 44,
-      "chart": 50,
-      "trend": "side"
+      "rsi": 43,
+      "chart": 25,
+      "trend": "down"
     },
     "hyperliquid": {
-      "ath": "-32%",
+      "ath": "-33%",
       "athAbs": 97.96,
       "rsi": 55
     },
@@ -315,7 +315,7 @@
       "athAbs": 5.35
     },
     "aave": {
-      "ath": "-85%",
+      "ath": "-86%",
       "athAbs": 661.69,
       "rsi": 23
     },
@@ -336,7 +336,7 @@
       "athAbs": 0.331336
     },
     "pendle": {
-      "ath": "-87%",
+      "ath": "-88%",
       "athAbs": 7.5
     },
     "zksync": {
@@ -652,18 +652,18 @@
   "opts": {
     "BTC": {
       "maxPain": 45500,
-      "pcr": 0.71,
-      "pcrVol": 1.07,
+      "pcr": 0.67,
+      "pcrVol": 0.42,
       "maxPainTotal": 58000,
       "pcrTotal": 0.78,
       "expiry": "21DEC26"
     },
     "ETH": {
       "maxPain": 1480,
-      "pcr": 0.9,
-      "pcrVol": 0.94,
+      "pcr": 0.82,
+      "pcrVol": 1.48,
       "maxPainTotal": 1700,
-      "pcrTotal": 0.56,
+      "pcrTotal": 0.55,
       "expiry": "21DEC26"
     }
   },
@@ -703,11 +703,11 @@
     "usdkrw": 1345,
     "fng": 13,
     "fngCls": "Extreme Fear",
-    "btcDom": 51.8,
-    "kimchi": 0.9,
-    "kimchiKrw": 564562,
-    "altseason": 92,
-    "altBeat": 45,
+    "btcDom": 51.6,
+    "kimchi": 0.8,
+    "kimchiKrw": 521405,
+    "altseason": 94,
+    "altBeat": 46,
     "altTotal": 49,
     "altWindow": "30d",
     "cpi": "3.7%",
