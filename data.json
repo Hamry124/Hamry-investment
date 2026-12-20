@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated": "2026-12-20T07:28:40.505Z",
+  "updated": "2026-12-20T14:00:03.665Z",
   "phase": 2,
   "prices": {
     "128940": {
@@ -22,72 +22,72 @@
       "price": 352500
     },
     "bitcoin": {
-      "price": 46418,
-      "chg": -1.4338
+      "price": 47167,
+      "chg": -0.25537
     },
     "ethereum": {
-      "price": 1542.87,
-      "chg": -1.41256
+      "price": 1566.86,
+      "chg": 0.31371
     },
     "ripple": {
-      "price": 0.781303,
-      "chg": -1.4482
+      "price": 0.795751,
+      "chg": 0.27426
     },
     "solana": {
-      "price": 59.51,
-      "chg": -0.98759
+      "price": 61.36,
+      "chg": 1.75721
     },
     "hyperliquid": {
-      "price": 65.88,
-      "chg": -0.50941
+      "price": 67.16,
+      "chg": 1.74146
     },
     "dogecoin": {
-      "price": 0.04956831,
-      "chg": -0.48933
+      "price": 0.050821,
+      "chg": 1.4342
     },
     "chainlink": {
-      "price": 7.86,
-      "chg": -1.24981
+      "price": 8.03,
+      "chg": 0.23253
     },
     "uniswap": {
-      "price": 4.44,
-      "chg": 0.05886
+      "price": 4.59,
+      "chg": 2.10308
     },
     "sui": {
-      "price": 0.592867,
-      "chg": -3.52097
+      "price": 0.605095,
+      "chg": -1.23094
     },
     "aave": {
-      "price": 95.18,
-      "chg": -0.85484
+      "price": 97.06,
+      "chg": 1.22591
     },
     "morpho": {
       "price": 1.74,
-      "chg": 6.08182
+      "chg": 3.50629
     },
     "ondo-finance": {
-      "price": 0.218483,
-      "chg": -2.74963
+      "price": 0.222858,
+      "chg": 0.48803
     },
     "filecoin": {
-      "price": 0.453229,
-      "chg": -3.56434
+      "price": 0.463972,
+      "chg": 0.04518
     },
     "world-liberty-financial": {
-      "price": 0.00678004,
-      "chg": -2.46663
+      "price": 0.006965,
+      "chg": -1.64999
     },
     "pendle": {
-      "price": 0.932355,
-      "chg": -0.95338
+      "price": 0.951491,
+      "chg": 0.35972
     },
     "zksync": {
-      "price": 0.00614603,
-      "chg": -2.64129
+      "price": 0.00629207,
+      "chg": 0.56516
     },
     "centrifuge": {
-      "price": 0.052985,
-      "chg": -3.54233
+      "price": 0.053913,
+      "chg": -2.1281
     },
     "NVDA": {
       "price": 141.22
@@ -270,28 +270,28 @@
       "trend": "down"
     },
     "ethereum": {
-      "ath": "-69%",
+      "ath": "-68%",
       "athAbs": 4946.05,
-      "rsi": 42,
+      "rsi": 43,
       "chart": 50,
       "trend": "side"
     },
     "ripple": {
-      "ath": "-79%",
+      "ath": "-78%",
       "athAbs": 3.65,
       "rsi": 41,
-      "chart": 25,
-      "trend": "down"
+      "chart": 50,
+      "trend": "side"
     },
     "solana": {
-      "ath": "-80%",
+      "ath": "-79%",
       "athAbs": 293.31,
-      "rsi": 43,
-      "chart": 25,
-      "trend": "down"
+      "rsi": 44,
+      "chart": 50,
+      "trend": "side"
     },
     "hyperliquid": {
-      "ath": "-33%",
+      "ath": "-31%",
       "athAbs": 97.96,
       "rsi": 55
     },
@@ -315,7 +315,7 @@
       "athAbs": 5.35
     },
     "aave": {
-      "ath": "-86%",
+      "ath": "-85%",
       "athAbs": 661.69,
       "rsi": 23
     },
@@ -336,7 +336,7 @@
       "athAbs": 0.331336
     },
     "pendle": {
-      "ath": "-88%",
+      "ath": "-87%",
       "athAbs": 7.5
     },
     "zksync": {
@@ -653,17 +653,17 @@
     "BTC": {
       "maxPain": 45500,
       "pcr": 0.67,
-      "pcrVol": 0.42,
+      "pcrVol": 0.29,
       "maxPainTotal": 58000,
-      "pcrTotal": 0.78,
+      "pcrTotal": 0.79,
       "expiry": "21DEC26"
     },
     "ETH": {
       "maxPain": 1480,
-      "pcr": 0.82,
-      "pcrVol": 1.48,
+      "pcr": 0.81,
+      "pcrVol": 1.09,
       "maxPainTotal": 1700,
-      "pcrTotal": 0.55,
+      "pcrTotal": 0.56,
       "expiry": "21DEC26"
     }
   },
@@ -703,9 +703,9 @@
     "usdkrw": 1345,
     "fng": 13,
     "fngCls": "Extreme Fear",
-    "btcDom": 51.6,
-    "kimchi": 0.8,
-    "kimchiKrw": 521405,
+    "btcDom": 51.8,
+    "kimchi": 0.9,
+    "kimchiKrw": 540921,
     "altseason": 94,
     "altBeat": 46,
     "altTotal": 49,
