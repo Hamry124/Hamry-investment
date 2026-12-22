@@ -1,93 +1,93 @@
 {
   "date": "2026-12-22",
-  "updated": "2026-12-22T01:09:48.314Z",
+  "updated": "2026-12-22T08:20:20.692Z",
   "phase": 2,
   "prices": {
     "128940": {
-      "price": 442000
+      "price": 449500
     },
     "207940": {
-      "price": 1376000
+      "price": 1405000
     },
     "247540": {
       "price": 194000
     },
     "267260": {
-      "price": 561000
+      "price": 554000
     },
     "329180": {
-      "price": 282500
+      "price": 280000
     },
     "373220": {
-      "price": 342500
+      "price": 350500
     },
     "bitcoin": {
-      "price": 44825,
-      "chg": -2.23664
+      "price": 44980,
+      "chg": -1.34648
     },
     "ethereum": {
-      "price": 1478.89,
-      "chg": -2.45508
+      "price": 1452.39,
+      "chg": -3.52757
     },
     "ripple": {
-      "price": 0.75068,
-      "chg": -2.24147
+      "price": 0.742334,
+      "chg": -3.03979
     },
     "solana": {
-      "price": 57.63,
-      "chg": -1.82938
+      "price": 56.85,
+      "chg": -2.8497
     },
     "hyperliquid": {
-      "price": 64.36,
-      "chg": -3.19513
+      "price": 63.97,
+      "chg": -3.32102
     },
     "dogecoin": {
-      "price": 0.04730106,
-      "chg": -1.4981
+      "price": 0.04705104,
+      "chg": -2.26421
     },
     "chainlink": {
-      "price": 7.65,
-      "chg": -1.58115
+      "price": 7.52,
+      "chg": -3.54948
     },
     "uniswap": {
-      "price": 4.27,
-      "chg": -2.44418
+      "price": 4.19,
+      "chg": -5.76108
     },
     "sui": {
-      "price": 0.554658,
-      "chg": -3.86376
+      "price": 0.550308,
+      "chg": -4.83437
     },
     "aave": {
-      "price": 91.57,
-      "chg": -1.99443
+      "price": 91.12,
+      "chg": -2.45286
     },
     "morpho": {
-      "price": 1.58,
-      "chg": -6.291
+      "price": 1.52,
+      "chg": -7.25631
     },
     "ondo-finance": {
-      "price": 0.156344,
-      "chg": -14.54636
+      "price": 0.15485,
+      "chg": -15.91111
     },
     "filecoin": {
-      "price": 0.445525,
-      "chg": 0.66967
+      "price": 0.428911,
+      "chg": -2.68765
     },
     "world-liberty-financial": {
-      "price": 0.00614655,
-      "chg": -7.62733
+      "price": 0.00607781,
+      "chg": -7.75799
     },
     "pendle": {
-      "price": 0.896495,
-      "chg": -0.03021
+      "price": 0.903829,
+      "chg": -0.76546
     },
     "zksync": {
-      "price": 0.00585035,
-      "chg": -3.70705
+      "price": 0.00576186,
+      "chg": -11.12203
     },
     "centrifuge": {
-      "price": 0.053203,
-      "chg": 4.4776
+      "price": 0.052884,
+      "chg": 1.05189
     },
     "NVDA": {
       "price": 141.44
@@ -168,71 +168,71 @@
       "price": 688.78
     },
     "000660": {
-      "price": 1208000
+      "price": 1182000
     },
     "005930": {
-      "price": 180450
+      "price": 178900
     },
     "006400": {
-      "price": 442000
+      "price": 441000
     },
     "096770": {
-      "price": 92300
+      "price": 92400
     },
     "066970": {
-      "price": 70400
+      "price": 69800
     },
     "003670": {
-      "price": 171900
+      "price": 173800
     },
     "042660": {
-      "price": 53500
+      "price": 52000
     },
     "010140": {
-      "price": 16380
+      "price": 16060
     },
     "012450": {
-      "price": 737000
+      "price": 726000
     },
     "064350": {
-      "price": 73000
+      "price": 71500
     },
     "079550": {
-      "price": 457500
+      "price": 430000
     },
     "034020": {
-      "price": 52500
+      "price": 51900
     },
     "052690": {
-      "price": 76600
+      "price": 76200
     },
     "068270": {
-      "price": 208500
+      "price": 213500
     },
     "009150": {
-      "price": 969000
+      "price": 943000
     },
     "011070": {
-      "price": 337500
+      "price": 336000
     },
     "011790": {
-      "price": 67000
+      "price": 66600
     }
   },
   "tech": {
     "128940": {
       "rsi": 53,
-      "chart": 50,
-      "trend": "side",
+      "chart": 75,
+      "trend": "up",
       "athAbs": 823333,
-      "ath": "-46%"
+      "ath": "-45%"
     },
     "207940": {
-      "rsi": 46,
+      "rsi": 47,
       "chart": 5,
       "trend": "down",
       "athAbs": 1987000,
-      "ath": "-31%"
+      "ath": "-29%"
     },
     "247540": {
       "rsi": 45,
@@ -249,18 +249,18 @@
       "ath": "-61%"
     },
     "329180": {
-      "rsi": 33,
+      "rsi": 32,
       "chart": 50,
       "trend": "side",
       "athAbs": 765000,
       "ath": "-63%"
     },
     "373220": {
-      "rsi": 47,
+      "rsi": 49,
       "chart": 50,
       "trend": "side",
       "athAbs": 629000,
-      "ath": "-46%"
+      "ath": "-44%"
     },
     "bitcoin": {
       "ath": "-64%",
@@ -270,43 +270,41 @@
       "trend": "down"
     },
     "ethereum": {
-      "ath": "-70%",
+      "ath": "-71%",
       "athAbs": 4946.05,
-      "rsi": 41,
-      "chart": 40,
-      "trend": "side"
+      "rsi": 41
     },
     "ripple": {
-      "ath": "-79%",
+      "ath": "-80%",
       "athAbs": 3.65,
       "rsi": 40,
       "chart": 15,
       "trend": "down"
     },
     "solana": {
-      "ath": "-80%",
+      "ath": "-81%",
       "athAbs": 293.31,
-      "rsi": 42,
-      "chart": 15,
-      "trend": "down"
+      "rsi": 42
     },
     "hyperliquid": {
-      "ath": "-34%",
+      "ath": "-35%",
       "athAbs": 97.96,
       "rsi": 55
     },
     "dogecoin": {
       "ath": "-94%",
       "athAbs": 0.731578,
-      "rsi": 34
+      "rsi": 40,
+      "chart": 15,
+      "trend": "down"
     },
     "chainlink": {
-      "ath": "-85%",
+      "ath": "-86%",
       "athAbs": 52.7,
       "rsi": 26
     },
     "uniswap": {
-      "ath": "-90%",
+      "ath": "-91%",
       "athAbs": 44.92,
       "rsi": 62
     },
@@ -320,7 +318,7 @@
       "rsi": 23
     },
     "morpho": {
-      "ath": "-62%",
+      "ath": "-63%",
       "athAbs": 4.17
     },
     "ondo-finance": {
@@ -383,16 +381,16 @@
       "ath": "-96%"
     },
     "IREN": {
-      "rsi": 34,
+      "rsi": 33,
       "chart": 5,
       "trend": "down",
       "athAbs": 76.87000274658203,
       "ath": "-82%"
     },
     "VRT": {
-      "rsi": 43,
-      "chart": 5,
-      "trend": "down",
+      "rsi": 44,
+      "chart": 30,
+      "trend": "side",
       "athAbs": 379.935,
       "ath": "-49%"
     },
@@ -411,21 +409,21 @@
       "ath": "-71%"
     },
     "NBIS": {
-      "rsi": 40,
+      "rsi": 39,
       "chart": 5,
       "trend": "down",
       "athAbs": 299.86,
       "ath": "-67%"
     },
     "ASTS": {
-      "rsi": 35,
-      "chart": 5,
-      "trend": "down",
+      "rsi": 39,
+      "chart": 30,
+      "trend": "side",
       "athAbs": 133.86000061035156,
       "ath": "-75%"
     },
     "RKLB": {
-      "rsi": 47,
+      "rsi": 48,
       "chart": 50,
       "trend": "side",
       "athAbs": 151,
@@ -439,21 +437,21 @@
       "ath": "-22%"
     },
     "CRCL": {
-      "rsi": 40,
+      "rsi": 41,
       "chart": 50,
       "trend": "side",
       "athAbs": 298.99,
       "ath": "-85%"
     },
     "COIN": {
-      "rsi": 30,
+      "rsi": 32,
       "chart": 5,
       "trend": "down",
       "athAbs": 444.65,
       "ath": "-78%"
     },
     "SMR": {
-      "rsi": 28,
+      "rsi": 27,
       "chart": 5,
       "trend": "down",
       "athAbs": 57.42,
@@ -461,20 +459,20 @@
     },
     "OKLO": {
       "rsi": 33,
-      "chart": 5,
+      "chart": 25,
       "trend": "down",
       "athAbs": 193.84,
       "ath": "-89%"
     },
     "IONQ": {
       "rsi": 50,
-      "chart": 30,
+      "chart": 50,
       "trend": "side",
       "athAbs": 103.23636363636363,
       "ath": "-65%"
     },
     "INFQ": {
-      "rsi": 62,
+      "rsi": 63,
       "chart": 100,
       "trend": "up",
       "athAbs": 21.280000686645508,
@@ -530,7 +528,7 @@
       "ath": "-40%"
     },
     "000660": {
-      "rsi": 54,
+      "rsi": 53,
       "chart": 50,
       "trend": "side",
       "athAbs": 2987000,
@@ -572,7 +570,7 @@
       "ath": "-77%"
     },
     "042660": {
-      "rsi": 41,
+      "rsi": 40,
       "chart": 5,
       "trend": "down",
       "athAbs": 564918.875,
@@ -583,56 +581,56 @@
       "chart": 30,
       "trend": "side",
       "athAbs": 42212.6484375,
-      "ath": "-61%"
+      "ath": "-62%"
     },
     "012450": {
-      "rsi": 48,
+      "rsi": 47,
       "chart": 30,
       "trend": "side",
       "athAbs": 1655000,
-      "ath": "-55%"
+      "ath": "-56%"
     },
     "064350": {
       "rsi": 41,
       "chart": 5,
       "trend": "down",
       "athAbs": 282000,
-      "ath": "-74%"
+      "ath": "-75%"
     },
     "079550": {
-      "rsi": 49,
-      "chart": 20,
-      "trend": "side",
-      "athAbs": 1118000,
-      "ath": "-59%"
-    },
-    "034020": {
       "rsi": 47,
       "chart": 20,
       "trend": "side",
+      "athAbs": 1118000,
+      "ath": "-62%"
+    },
+    "034020": {
+      "rsi": 46,
+      "chart": 20,
+      "trend": "side",
       "athAbs": 151594.765625,
-      "ath": "-65%"
+      "ath": "-66%"
     },
     "052690": {
       "rsi": 46,
       "chart": 20,
       "trend": "side",
       "athAbs": 198000,
-      "ath": "-61%"
+      "ath": "-62%"
     },
     "068270": {
-      "rsi": 58,
-      "chart": 95,
+      "rsi": 60,
+      "chart": 100,
       "trend": "up",
       "athAbs": 325235.46875,
-      "ath": "-36%"
+      "ath": "-34%"
     },
     "009150": {
       "rsi": 54,
       "chart": 50,
       "trend": "side",
       "athAbs": 2417000,
-      "ath": "-60%"
+      "ath": "-61%"
     },
     "011070": {
       "rsi": 48,
@@ -642,7 +640,7 @@
       "ath": "-81%"
     },
     "011790": {
-      "rsi": 43,
+      "rsi": 42,
       "chart": 0,
       "trend": "down",
       "athAbs": 208000,
@@ -651,19 +649,19 @@
   },
   "opts": {
     "BTC": {
-      "maxPain": 46000,
-      "pcr": 0.35,
-      "pcrVol": 0.39,
+      "maxPain": 45500,
+      "pcr": 0.39,
+      "pcrVol": 0.56,
       "maxPainTotal": 58000,
       "pcrTotal": 0.75,
       "expiry": "23DEC26"
     },
     "ETH": {
       "maxPain": 1500,
-      "pcr": 0.31,
-      "pcrVol": 0.2,
+      "pcr": 0.38,
+      "pcrVol": 0.26,
       "maxPainTotal": 1700,
-      "pcrTotal": 0.54,
+      "pcrTotal": 0.55,
       "expiry": "23DEC26"
     }
   },
@@ -679,22 +677,22 @@
       "ath": "-10%"
     },
     "KOSPI": {
-      "price": 5211.92,
+      "price": 5173.41,
       "rsi": 52,
-      "ath": "-44%"
+      "ath": "-45%"
     },
     "KOSDAQ": {
-      "price": 746.65,
+      "price": 744.27,
       "rsi": 44,
       "ath": "-39%"
     },
     "WTI 유가": {
-      "price": 81.73,
+      "price": 81.57,
       "rsi": 52,
       "ath": "-45%"
     },
     "Brent 유가": {
-      "price": 88.68,
+      "price": 88.39,
       "rsi": 52,
       "ath": "-40%"
     }
@@ -703,11 +701,11 @@
     "usdkrw": 1333,
     "fng": 12,
     "fngCls": "Extreme Fear",
-    "btcDom": 51.3,
-    "kimchi": 1.6,
-    "kimchiKrw": 934420,
-    "altseason": 94,
-    "altBeat": 46,
+    "btcDom": 51.5,
+    "kimchi": 1.9,
+    "kimchiKrw": 1160873,
+    "altseason": 90,
+    "altBeat": 44,
     "altTotal": 49,
     "altWindow": "30d",
     "cpi": "3.7%",
@@ -817,68 +815,68 @@
   },
   "fund": {
     "128940": {
-      "per": "49.96배",
-      "fper": "43.23배"
+      "per": "50.81배",
+      "fper": "43.97배"
     },
     "207940": {
-      "per": "76.69배",
-      "fper": "67.67배"
+      "per": "78.31배",
+      "fper": "69.10배"
     },
     "267260": {
-      "per": "48.96배",
-      "fper": "40.80배"
+      "per": "48.35배",
+      "fper": "40.29배"
     },
     "329180": {
-      "per": "5.81배",
-      "fper": "4.75배"
+      "per": "5.76배",
+      "fper": "4.71배"
     },
     "000660": {
-      "per": "5.02배",
-      "fper": "3.70배"
+      "per": "4.91배",
+      "fper": "3.62배"
     },
     "005930": {
-      "per": "6.45배",
-      "fper": "3.79배"
+      "per": "6.39배",
+      "fper": "3.76배"
     },
     "042660": {
-      "per": "8.77배",
-      "fper": "7.52배"
+      "per": "8.53배",
+      "fper": "7.31배"
     },
     "010140": {
-      "per": "9.53배",
-      "fper": "8.34배"
+      "per": "9.34배",
+      "fper": "8.18배"
     },
     "012450": {
-      "per": "14.25배",
-      "fper": "12.71배"
+      "per": "14.03배",
+      "fper": "12.52배"
     },
     "064350": {
-      "per": "3.78배",
-      "fper": "3.33배"
+      "per": "3.70배",
+      "fper": "3.26배"
     },
     "079550": {
-      "per": "12.77배",
-      "fper": "11.71배"
+      "per": "12.00배",
+      "fper": "11.01배"
     },
     "034020": {
-      "per": "19.68배",
-      "fper": "16.40배"
+      "per": "19.46배",
+      "fper": "16.22배"
     },
     "052690": {
-      "per": "26.36배",
-      "fper": "23.06배"
+      "per": "26.22배",
+      "fper": "22.94배"
     },
     "068270": {
-      "per": "22.03배",
-      "fper": "18.90배"
+      "per": "22.56배",
+      "fper": "19.35배"
     },
     "009150": {
-      "per": "15.11배",
-      "fper": "12.59배"
+      "per": "14.70배",
+      "fper": "12.25배"
     },
     "011070": {
-      "per": "5.69배",
-      "fper": "4.75배"
+      "per": "5.67배",
+      "fper": "4.73배"
     },
     "NVDA": {
       "per": "25.33배",
