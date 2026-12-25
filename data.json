@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated": "2026-12-25T16:59:37.365Z",
+  "updated": "2026-12-25T21:51:52.758Z",
   "phase": 2,
   "prices": {
     "128940": {
@@ -22,72 +22,72 @@
       "price": 338500
     },
     "bitcoin": {
-      "price": 49451,
-      "chg": -0.69894
+      "price": 49714,
+      "chg": 2.5001
     },
     "ethereum": {
-      "price": 1575.95,
-      "chg": -0.34821
+      "price": 1586.61,
+      "chg": 2.58027
     },
     "ripple": {
-      "price": 0.81265,
-      "chg": -0.66031
+      "price": 0.818188,
+      "chg": 2.59156
     },
     "solana": {
-      "price": 60.95,
-      "chg": -0.95073
+      "price": 61.3,
+      "chg": 1.72584
     },
     "hyperliquid": {
-      "price": 68.95,
-      "chg": -0.7982
+      "price": 70.09,
+      "chg": 0.79877
     },
     "dogecoin": {
-      "price": 0.050017,
-      "chg": -1.64639
+      "price": 0.050137,
+      "chg": 1.12925
     },
     "chainlink": {
-      "price": 7.85,
-      "chg": -1.89894
+      "price": 7.9,
+      "chg": 0.75802
     },
     "uniswap": {
-      "price": 4.42,
-      "chg": -1.32878
+      "price": 4.46,
+      "chg": 1.02206
     },
     "sui": {
-      "price": 0.583324,
-      "chg": -0.82142
+      "price": 0.586559,
+      "chg": 1.98484
     },
     "aave": {
-      "price": 94.54,
-      "chg": -0.64639
+      "price": 95.24,
+      "chg": 2.16183
     },
     "morpho": {
-      "price": 1.55,
-      "chg": 3.04529
+      "price": 1.58,
+      "chg": 3.46973
     },
     "ondo-finance": {
-      "price": 0.157579,
-      "chg": -6.03338
+      "price": 0.159564,
+      "chg": -1.67714
     },
     "filecoin": {
-      "price": 0.446702,
-      "chg": -1.49249
+      "price": 0.444779,
+      "chg": 1.82232
     },
     "world-liberty-financial": {
-      "price": 0.00667457,
-      "chg": -4.33369
+      "price": 0.00675197,
+      "chg": -4.04531
     },
     "pendle": {
-      "price": 0.950315,
-      "chg": -0.66102
+      "price": 0.970225,
+      "chg": 4.72936
     },
     "zksync": {
-      "price": 0.00612446,
-      "chg": -4.30576
+      "price": 0.00615938,
+      "chg": -0.69399
     },
     "centrifuge": {
-      "price": 0.059178,
-      "chg": -1.3545
+      "price": 0.060469,
+      "chg": 3.09522
     },
     "NVDA": {
       "price": 141.83
@@ -272,20 +272,26 @@
     "ethereum": {
       "ath": "-68%",
       "athAbs": 4946.05,
-      "rsi": 43
+      "rsi": 44,
+      "chart": 50,
+      "trend": "side"
     },
     "ripple": {
       "ath": "-78%",
       "athAbs": 3.65,
-      "rsi": 44
+      "rsi": 44,
+      "chart": 50,
+      "trend": "side"
     },
     "solana": {
       "ath": "-79%",
       "athAbs": 293.31,
-      "rsi": 45
+      "rsi": 45,
+      "chart": 50,
+      "trend": "side"
     },
     "hyperliquid": {
-      "ath": "-30%",
+      "ath": "-28%",
       "athAbs": 97.96,
       "rsi": 55
     },
@@ -314,7 +320,7 @@
       "rsi": 23
     },
     "morpho": {
-      "ath": "-63%",
+      "ath": "-62%",
       "athAbs": 4.17
     },
     "ondo-finance": {
@@ -646,18 +652,18 @@
   "opts": {
     "BTC": {
       "maxPain": 48000,
-      "pcr": 0.57,
-      "pcrVol": 0.88,
+      "pcr": 0.62,
+      "pcrVol": 0.59,
       "maxPainTotal": 52000,
-      "pcrTotal": 0.77,
+      "pcrTotal": 0.78,
       "expiry": "26DEC26"
     },
     "ETH": {
       "maxPain": 1540,
-      "pcr": 0.91,
-      "pcrVol": 0.63,
+      "pcr": 0.85,
+      "pcrVol": 0.56,
       "maxPainTotal": 1700,
-      "pcrTotal": 0.77,
+      "pcrTotal": 0.76,
       "expiry": "26DEC26"
     }
   },
@@ -697,11 +703,11 @@
     "usdkrw": 1335,
     "fng": 15,
     "fngCls": "Extreme Fear",
-    "btcDom": 52.7,
+    "btcDom": 52.8,
     "kimchi": 1.1,
-    "kimchiKrw": 716674,
-    "altseason": 90,
-    "altBeat": 44,
+    "kimchiKrw": 733436,
+    "altseason": 86,
+    "altBeat": 42,
     "altTotal": 49,
     "altWindow": "30d",
     "cpi": "3.7%",
