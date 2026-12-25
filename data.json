@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated": "2026-12-25T09:46:18.270Z",
+  "updated": "2026-12-25T16:59:37.365Z",
   "phase": 2,
   "prices": {
     "128940": {
@@ -22,72 +22,72 @@
       "price": 338500
     },
     "bitcoin": {
-      "price": 50197,
-      "chg": 4.21296
+      "price": 49451,
+      "chg": -0.69894
     },
     "ethereum": {
-      "price": 1595.87,
-      "chg": 1.88289
+      "price": 1575.95,
+      "chg": -0.34821
     },
     "ripple": {
-      "price": 0.821793,
-      "chg": 4.2414
+      "price": 0.81265,
+      "chg": -0.66031
     },
     "solana": {
-      "price": 62.14,
-      "chg": 2.94023
+      "price": 60.95,
+      "chg": -0.95073
     },
     "hyperliquid": {
-      "price": 70.19,
-      "chg": 0.96691
+      "price": 68.95,
+      "chg": -0.7982
     },
     "dogecoin": {
-      "price": 0.050802,
-      "chg": 0.77364
+      "price": 0.050017,
+      "chg": -1.64639
     },
     "chainlink": {
-      "price": 7.99,
-      "chg": 1.42655
+      "price": 7.85,
+      "chg": -1.89894
     },
     "uniswap": {
-      "price": 4.55,
-      "chg": 0.77143
+      "price": 4.42,
+      "chg": -1.32878
     },
     "sui": {
-      "price": 0.597688,
-      "chg": 2.87319
+      "price": 0.583324,
+      "chg": -0.82142
     },
     "aave": {
-      "price": 96.85,
-      "chg": 2.89844
+      "price": 94.54,
+      "chg": -0.64639
     },
     "morpho": {
-      "price": 1.6,
-      "chg": 5.08293
+      "price": 1.55,
+      "chg": 3.04529
     },
     "ondo-finance": {
-      "price": 0.163579,
-      "chg": -1.13492
+      "price": 0.157579,
+      "chg": -6.03338
     },
     "filecoin": {
-      "price": 0.450723,
-      "chg": 0.46241
+      "price": 0.446702,
+      "chg": -1.49249
     },
     "world-liberty-financial": {
-      "price": 0.00705507,
-      "chg": 4.64877
+      "price": 0.00667457,
+      "chg": -4.33369
     },
     "pendle": {
-      "price": 0.963009,
-      "chg": 1.55499
+      "price": 0.950315,
+      "chg": -0.66102
     },
     "zksync": {
-      "price": 0.00636881,
-      "chg": 1.13443
+      "price": 0.00612446,
+      "chg": -4.30576
     },
     "centrifuge": {
-      "price": 0.059066,
-      "chg": -1.38844
+      "price": 0.059178,
+      "chg": -1.3545
     },
     "NVDA": {
       "price": 141.83
@@ -263,9 +263,9 @@
       "ath": "-46%"
     },
     "bitcoin": {
-      "ath": "-60%",
+      "ath": "-61%",
       "athAbs": 126080,
-      "rsi": 41,
+      "rsi": 40,
       "chart": 50,
       "trend": "side"
     },
@@ -275,7 +275,7 @@
       "rsi": 43
     },
     "ripple": {
-      "ath": "-77%",
+      "ath": "-78%",
       "athAbs": 3.65,
       "rsi": 44
     },
@@ -285,7 +285,7 @@
       "rsi": 45
     },
     "hyperliquid": {
-      "ath": "-28%",
+      "ath": "-30%",
       "athAbs": 97.96,
       "rsi": 55
     },
@@ -309,16 +309,16 @@
       "athAbs": 5.35
     },
     "aave": {
-      "ath": "-85%",
+      "ath": "-86%",
       "athAbs": 661.69,
       "rsi": 23
     },
     "morpho": {
-      "ath": "-62%",
+      "ath": "-63%",
       "athAbs": 4.17
     },
     "ondo-finance": {
-      "ath": "-92%",
+      "ath": "-93%",
       "athAbs": 2.14
     },
     "filecoin": {
@@ -646,18 +646,18 @@
   "opts": {
     "BTC": {
       "maxPain": 48000,
-      "pcr": 0.61,
-      "pcrVol": 1.01,
+      "pcr": 0.57,
+      "pcrVol": 0.88,
       "maxPainTotal": 52000,
       "pcrTotal": 0.77,
       "expiry": "26DEC26"
     },
     "ETH": {
       "maxPain": 1540,
-      "pcr": 1.08,
-      "pcrVol": 1.06,
+      "pcr": 0.91,
+      "pcrVol": 0.63,
       "maxPainTotal": 1700,
-      "pcrTotal": 0.76,
+      "pcrTotal": 0.77,
       "expiry": "26DEC26"
     }
   },
@@ -697,11 +697,11 @@
     "usdkrw": 1335,
     "fng": 15,
     "fngCls": "Extreme Fear",
-    "btcDom": 52.9,
-    "kimchi": 0.9,
-    "kimchiKrw": 571790,
-    "altseason": 86,
-    "altBeat": 42,
+    "btcDom": 52.7,
+    "kimchi": 1.1,
+    "kimchiKrw": 716674,
+    "altseason": 90,
+    "altBeat": 44,
     "altTotal": 49,
     "altWindow": "30d",
     "cpi": "3.7%",
